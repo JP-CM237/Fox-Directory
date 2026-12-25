@@ -1,2 +1,2 @@
 # Fox Directory
-This is a custum drawn pack of six fox stickers, each in a different mood
+This is going to be a Display website of "something i Find cool" and have cute foxes guide you around the site.
