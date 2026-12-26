@@ -119,6 +119,12 @@ p {
         width: 100%;
         min-height: 200px;
     }
+    .directory-grid{
+        grid-template-columns: 1fr;
+    }
+    .directories {
+        padding: 60px 24px;
+    }
 }
 .hero-image {
     flex: 1;
@@ -146,4 +152,45 @@ p {
 }
 .section-heading > p:last-child{
     font-size: 16px;
+}
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.directory-card{
+    background-color: #FFF8EB;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e8d8be;
+    transition: transform 0.3s ease;
+}
+.directory-card:hover{
+    transform: translateY(-6px);
+}
+.card-icon{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.card-category {
+    color: #879777;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+.directory-card h3{
+    font-size: 24px;
+    margin-bottom: 24px;
+}
+.directory-card > p:not(.card-category) {
+    margin-bottom: 20px;
+}
+.directory-card a {
+    color: #754C32;
+    font-weight: 800;
+    text-decoration: none;
+}
+.directory-card a:hover{
+    color: #E99A52;
 }
