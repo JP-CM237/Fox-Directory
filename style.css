@@ -1,0 +1,48 @@
+*
+{
+    margin :0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1, h2, h3, h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #754c32;
+}
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+p {
+    line-height: 1.7;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: Center;
+
+    padding: 20px 50px;
+    background-color: #FFF8EB;
+}
+.logo {
+    display: flex;
+    align-items: Center;
+    gap: 10px;
+}
+.logo h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #754C32;
+    font-size: 24px;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #754c32;
+    font-weight: 700;
+}
+.nav-links a:hover {
+    color: #E99A52;
+}
