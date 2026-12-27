@@ -1,18 +1,23 @@
 const directories = [
     {
         title: "The Human Mind",
-        category: "science",
-        description: "Explore fascinating ideas about how humans think, learn and remember",
-        icon: "🧠"
+        category: "Science",
+        description: "Explore fascinating ideas about how humans think, learn and remember.",
+        icon: "🧠",
+        link: "directories/human-mind.html"
     },
     {
         title: "A Topic Yet To Come",
-        category: "coming soon",
+        category: "Coming Soon",
         description: "Another interesting subject waiting to be explored.",
-        icon: "🌱"
+        icon: "🌱",
+        link: "#"
     }
 ];
+
+
 const directoryGrid = document.getElementById("directoryGrid");
+
 
 directories.forEach(directory => {
     const card = document.createElement("article");
@@ -24,7 +29,7 @@ directories.forEach(directory => {
         <p class="card-category">${directory.category}</p>
         <h3>${directory.title}</h3>
         <p>${directory.description}</p>
-        <a href="#">Explore directory →</a>
+        <a href="${directory.link}">Explore directory →</a>
     `;
 
     directoryGrid.appendChild(card);
